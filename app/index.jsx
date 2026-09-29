@@ -1,4 +1,4 @@
-//import Constants from 'expo-constants';
+import Constants from 'expo-constants';
 import { StyleSheet } from 'react-native';
 import { WebView } from 'react-native-webview';
 
@@ -18,6 +18,7 @@ export default function App() {
 const styles = StyleSheet.create({
     container: {
         flex: 1,
+        paddingTop: Constants.statusBarHeight,
         //marginTop: Constants.statusBarHeight,
     },
 });
